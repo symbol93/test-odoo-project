@@ -6,3 +6,4 @@ class TestItem(models.Model):
     _description = 'Test Item'
 
     name = fields.Char(string='Name', required=True)
+    description = fields.Text(string='Description')
